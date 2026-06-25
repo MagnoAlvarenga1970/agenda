@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda do Professor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Agenda do Professor</h1>
+
+        <form id="agendaForm">
+            <input type="hidden" id="indice">
+
+            <label>Aula / Disciplina</label>
+            <input type="text" id="aula" required>
+
+            <label>Dia da Semana</label>
+            <select id="diaSemana" required>
+                <option value="">Selecione</option>
+                <option>Segunda-feira</option>
+                <option>Terça-feira</option>
+                <option>Quarta-feira</option>
+                <option>Quinta-feira</option>
+                <option>Sexta-feira</option>
+                <option>Sábado</option>
+            </select>
+
+            <label>Horário</label>
+            <input type="time" id="horario" required>
+
+            <label>Data da Aula</label>
+            <input type="date" id="dataAula" required>
+
+            <label>Conteúdo Ministrado</label>
+            <textarea id="conteudo" rows="4" required></textarea>
+
+            <label>Data da Prova</label>
+            <input type="date" id="dataProva">
+
+            <button type="submit">Salvar</button>
+        </form>
+
+        <h2>Agenda Cadastrada</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Aula</th>
+                    <th>Dia</th>
+                    <th>Horário</th>
+                    <th>Data Aula</th>
+                    <th>Conteúdo</th>
+                    <th>Data Prova</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaAgenda"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
